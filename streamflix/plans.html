@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streamflix - Choose Your Plan</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="plans.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <span>S</span>treamflix
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tvshows.html">TV Shows</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="cartoons.html">Cartoons</a></li>
+                <li><a href="mylist.html">My List</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <i class="fas fa-search" onclick="window.location.href='search.html'"></i>
+            <i class="fas fa-crown" onclick="window.location.href='plans.html'"></i>
+            <i class="fas fa-user" onclick="window.location.href='login.html'"></i>
+            <div class="avatar" onclick="window.location.href='profile.html'"></div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <div class="plans-header">
+            <h1>Choose the plan that's right for you</h1>
+            <p>Watch anywhere. Cancel anytime. Switch plans seamlessly.</p>
+        </div>
+        
+        <div class="plans-container">
+            <!-- Basic Plan -->
+            <div class="plan-card">
+                <div class="plan-header">
+                    <h3>Basic</h3>
+                    <div class="plan-price">$9.99<span>/month</span></div>
+                </div>
+                <ul class="plan-features">
+                    <li><i class="fas fa-check"></i> 720p (HD) Resolution</li>
+                    <li><i class="fas fa-check"></i> Watch on 1 device</li>
+                    <li><i class="fas fa-check"></i> Unlimited movies & shows</li>
+                    <li><i class="fas fa-check"></i> Cancel anytime</li>
+                    <li><i class="fas fa-times"></i> Ultra HD not available</li>
+                </ul>
+                <button class="plan-btn" onclick="alert('Selected Basic Plan')">Select Basic</button>
+            </div>
+            
+            <!-- Standard Plan -->
+            <div class="plan-card popular">
+                <div class="popular-badge">MOST POPULAR</div>
+                <div class="plan-header">
+                    <h3>Standard</h3>
+                    <div class="plan-price">$14.99<span>/month</span></div>
+                </div>
+                <ul class="plan-features">
+                    <li><i class="fas fa-check"></i> 1080p (Full HD) Resolution</li>
+                    <li><i class="fas fa-check"></i> Watch on 2 devices</li>
+                    <li><i class="fas fa-check"></i> Unlimited movies & shows</li>
+                    <li><i class="fas fa-check"></i> Cancel anytime</li>
+                    <li><i class="fas fa-check"></i> Download on 2 devices</li>
+                </ul>
+                <button class="plan-btn" onclick="alert('Selected Standard Plan')">Select Standard</button>
+            </div>
+            
+            <!-- Premium Plan -->
+            <div class="plan-card">
+                <div class="plan-header">
+                    <h3>Premium</h3>
+                    <div class="plan-price">$19.99<span>/month</span></div>
+                </div>
+                <ul class="plan-features">
+                    <li><i class="fas fa-check"></i> 4K + HDR Resolution</li>
+                    <li><i class="fas fa-check"></i> Watch on 4 devices</li>
+                    <li><i class="fas fa-check"></i> Unlimited movies & shows</li>
+                    <li><i class="fas fa-check"></i> Cancel anytime</li>
+                    <li><i class="fas fa-check"></i> Download on 4 devices</li>
+                </ul>
+                <button class="plan-btn" onclick="alert('Selected Premium Plan')">Select Premium</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <a href="#">Audio and Subtitles</a>
+                    <a href="#">Help Center</a>
+                    <a href="#">Media Center</a>
+                    <a href="#">Investor Relations</a>
+                </div>
+                <div class="footer-column">
+                    <a href="#">Jobs</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookie Preferences</a>
+                </div>
+                <div class="footer-column">
+                    <a href="plans.html">Plans</a>
+                    <a href="login.html">Sign In</a>
+                    <a href="signup.html">Sign Up</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 Streamflix, Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="plans.js">
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streamflix - Sign In</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <!-- Floating small S symbols -->
+    <div class="bg-symbols" id="bgSymbols"></div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span>S</span>treamflix
+        </div>
+    </nav>
+
+    <div class="auth-container">
+        <div class="auth-box">
+            <h1>Sign In</h1>
+            <form onsubmit="event.preventDefault(); window.location.href='index.html'">
+                <div class="form-group">
+                    <input type="email" placeholder="Email or phone number" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="auth-btn">Sign In</button>
+                <div class="auth-links">
+                    <p>New to Streamflix? <a href="signup.html">Sign up now</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <div class="footer-column">
+                    <a href="#">Questions? Contact us.</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Help Center</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+                <div class="footer-column">
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookie Preferences</a>
+                    <a href="#">Corporate Information</a>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 Streamflix, Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="login.js">
+        // Create floating S symbols
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streamflix - Search</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="search.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <span>S</span>treamflix
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tvshows.html">TV Shows</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="cartoons.html">Cartoons</a></li>
+                <li><a href="mylist.html">My List</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <i class="fas fa-search" onclick="window.location.href='search.html'"></i>
+            <i class="fas fa-crown" onclick="window.location.href='plans.html'"></i>
+            <i class="fas fa-user" onclick="window.location.href='login.html'"></i>
+            <div class="avatar" onclick="window.location.href='profile.html'"></div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <div class="search-container">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search for movies, TV shows, cartoons..." id="searchInput">
+            </div>
+            
+            <div class="search-filters">
+                <button class="filter-chip active">All</button>
+                <button class="filter-chip">Movies</button>
+                <button class="filter-chip">TV Shows</button>
+                <button class="filter-chip">Cartoons</button>
+                <button class="filter-chip">Anime</button>
+            </div>
+            
+            <div class="movies-grid" id="searchResults">
+                <!-- Search results will appear here -->
+            </div>
+            
+            <div class="popular-searches">
+                <h3>Popular Searches</h3>
+                <div class="popular-tags">
+                    <span onclick="quickSearch('Stranger Things')">Stranger Things</span>
+                    <span onclick="quickSearch('Money Heist')">Money Heist</span>
+                    <span onclick="quickSearch('Squid Game')">Squid Game</span>
+                    <span onclick="quickSearch('Wednesday')">Wednesday</span>
+                    <span onclick="quickSearch('The Crown')">The Crown</span>
+                    <span onclick="quickSearch('Jawan')">Jawan</span>
+                    <span onclick="quickSearch('Pathaan')">Pathaan</span>
+                    <span onclick="quickSearch('Mirzapur')">Mirzapur</span>
+                    <span onclick="quickSearch('Attack on Titan')">Attack on Titan</span>
+                    <span onclick="quickSearch('Demon Slayer')">Demon Slayer</span>
+                    <span onclick="quickSearch('Oppenheimer')">Oppenheimer</span>
+                    <span onclick="quickSearch('Barbie')">Barbie</span>
+                    <span onclick="quicksearch('Dhurandhar')">Dhurandhar</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <a href="#">Audio and Subtitles</a>
+                    <a href="#">Help Center</a>
+                    <a href="#">Media Center</a>
+                    <a href="#">Investor Relations</a>
+                </div>
+                <div class="footer-column">
+                    <a href="#">Jobs</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookie Preferences</a>
+                </div>
+                <div class="footer-column">
+                    <a href="plans.html">Plans</a>
+                    <a href="login.html">Sign In</a>
+                    <a href="signup.html">Sign Up</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 Streamflix, Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="search.js">
+        
+        
+    </script>
+</body>
+</html>
